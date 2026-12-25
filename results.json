@@ -1,0 +1,13 @@
+{
+  "problem": 386,
+  "outcome_class": "PARTIAL finite frontier extension; infinitude open; not prize-eligible",
+  "results": {
+    "k3": {"bound_n": 10000000000, "solutions_up_to_symmetry": [[7, 3]]},
+    "k4": {"bound_n": 10000000000, "solutions_up_to_symmetry": [[10, 4], [14, 4]]},
+    "k5": {"bound_n": 1000000000, "solutions_up_to_symmetry": []}
+  },
+  "blocks_considered_t_eq_k": {"k3": 455052509, "k4": 455052508, "k5": 50847530},
+  "blocks_tested_t_gt_k": {"k3": 1349606, "k4": 3406065, "k5": 1059521},
+  "prime_count_controls": {"pi_1e9": 50847534, "pi_1e10": 455052511},
+  "date": "2026-12-25"
+}

@@ -1,0 +1,10 @@
+stream limit = 10000000000
+pi(10^9) = 50847534
+pi(stream limit) = 455052511
+stored primes <= 1.1e8: 6303309
+t=k blocks considered: k=3 455052509, k=4 455052508, k=5 50847530
+t>3 blocks tested (k=3): 1349606
+t>4 blocks tested (k=4): 3406065
+t>5 blocks tested (k=5): 1059521
+solutions with n>1000 in range: 0
+PASS blocks386
