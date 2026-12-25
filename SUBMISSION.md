@@ -21,3 +21,5 @@
 - **Authorization:** David Balsa authorized this work. He did not
   personally check the mathematics.
 - **Review status:** Not peer reviewed.
+
+Repository: https://github.com/davidbp87-droid/erdos-386-consecutive-prime-binomials-k345
