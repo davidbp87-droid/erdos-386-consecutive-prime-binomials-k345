@@ -1,6 +1,9 @@
 # Erdős Problem #386 — no solutions for k = 3, 4 (n ≤ 10^10) or k = 5 (n ≤ 10^9)
 
-**Outcome class: PARTIAL result (finite frontier extension). This
+> **Correction / citation update (2026-12-26).** Juan Beltran already covered k≤32 up to 10^10 on 25 December 2026 (submission gofzp7). This package is an independent confirmation for k=3,4 (and must not be presented as a new frontier for those k); frontier-extension/novelty wording below is withdrawn for k=3,4. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
+**Outcome class: PARTIAL result (independent confirmation (see correction above)). This
 does not solve Problem #386, does not decide infinitude, and is not
 prize-eligible.**
 
@@ -24,7 +27,7 @@ to symmetry; deep sweep `k ≤ 64`, `n ≤ 10^7`, nothing new):
   are `(10,4)` and `(14,4)`.
 - **k = 5:** no solution with `n ≤ 10^9` at all.
 
-That is a factor 1000 beyond the July frontier for `k = 3, 4` and a
+For k=3,4 this confirms Juan Beltran's 25 Dec 2026 k≤32, 10^10 coverage (see correction above); relative to the July frontier it is a factor 1000 and a
 factor 100 for `k = 5`. The `k = 2` case is not touched: analytic
 work there reaches far beyond direct search (see Novelty check).
 

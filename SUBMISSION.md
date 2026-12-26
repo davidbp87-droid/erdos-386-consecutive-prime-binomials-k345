@@ -1,9 +1,12 @@
 # Submission — Erdős Problem #386
 
+> **Correction / citation update (2026-12-26).** Juan Beltran already covered k≤32 up to 10^10 on 25 December 2026 (submission gofzp7). This package is an independent confirmation for k=3,4 (and must not be presented as a new frontier for those k); frontier-extension/novelty wording below is withdrawn for k=3,4. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 - **Proposed repository name:** `erdos-386-consecutive-prime-binomials-k345`
 - **Author / signatory:** David Balsa <davidbp87@gmail.com>
 - **Publication consent:** yes
-- **Outcome class:** PARTIAL, finite frontier extension. Not a
+- **Outcome class:** PARTIAL, independent confirmation (see correction above). Not a
   solution of #386, not prize-eligible. Infinitude remains open,
   even for `k = 2`.
 - **Claim:** `C(n,3)` is a product of consecutive primes only for
